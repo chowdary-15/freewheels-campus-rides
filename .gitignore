@@ -1,0 +1,43 @@
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+!.env.production
+
+# Dependencies
+node_modules/
+
+# Build output / test output
+dist/
+build/
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local database/test artifacts
+state.json
+*.tmp
+check-env.js
+test-db.js
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
